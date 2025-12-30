@@ -1,0 +1,12 @@
+torch
+torchvision
+pandas
+efficientnet-pytorch
+Pillow
+scikit-learn
+seaborn
+matplotlib
+numpy
+fastapi
+uvicorn[standard]
+python-multipart
