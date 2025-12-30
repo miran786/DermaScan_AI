@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1088919928349",
+    "project_id": "dermascan-61650",
+    "storage_bucket": "dermascan-61650.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1088919928349:android:aa2f71f4f7192fcf5690f4",
+        "android_client_info": {
+          "package_name": "com.miran"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbod_xiR28HcLRBKcUfFVFaQ-bbUmsLFo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
